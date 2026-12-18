@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+    <body>
+        <div class="main">    
+
+                <div class="head-image"> 
+                <div class="title"><h1>Course Registration</h1>
+                <p>Join our next frontend class</p></div>
+                    
+                <img src="./images/a-creative-composition-of-a-book-and-a-laptop-on-a-light-blue-background-symbolizing-knowledge-and-technology-photo.jpg" alt="photo">
+                </div>
+
+            <form>  
+
+                 <div class="form-column">
+                 <label for="name">Full Name</label>  
+                 <input type="text" id="name" placeholder="Enter your full name">    
+                 </div> 
+
+                 <div class="form-column"> 
+                 <label for="email">Email</label>
+                 <input type="email" id="email" placeholder="Enter your email address"> 
+                 </div>
+
+                 <div class="form-column">
+                 <label for="phone">Phone Number</label>
+                 <input type="tel" id="phone" placeholder="Enter your phone number">    
+                 </div> 
+
+                 <div class="form-column">
+                 <label for="course">Course Selection</label>
+                 <select id="course">
+                 <option value="" disabled selected>Select a course</option>
+                 <option value="course1">Course 1</option>
+                 <option value="course2">Course 2</option>
+                 <option value="course3">Course 3</option>
+                 </select>
+                 </div> 
+
+                 <div class="form-row">
+                 <h3>Learning Mode</h3>    
+                 <input type="radio" id="online" name="learning-mode" value="online">    
+                 <label for="online">online</label> 
+                 </div> 
+
+                 <div class="form-row">  
+                 <input type="radio" id="offline" name="learning-mode" value="offline">
+                 <label for="offline">offline</label>   
+                 </div>   
+
+                 <div class="form-row">
+                 <h3>Topics of Intereset</h3>
+                 <input type="checkbox" name="topic-interest" id="HTML" value="HTML">
+                 <label for="HTML">HTML</label> 
+                 </div>
+
+                 <div class="form-row">
+                 <input type="checkbox" name="topic-interest" id="CSS" value="CSS">
+                 <label for="CSS">CSS</label>
+                 </div>
+
+                 <div class="form-row">
+                 <input type="checkbox" name="topic-interest" id="flexbox" value="flexbox">
+                 <label for="flexbox">flexbox</label>   
+                 </div>
+
+                 <div class="form-column">
+                 <label for="text">Why do you want to join?</label> 
+                 <textarea name="text" id="text" placeholder="Tell us in a few sentences..."></textarea>
+                 </div>
+
+                 <div class="form-row">
+                 <input type="checkbox" name="course-terms" id="Terms" value="">
+                 <label for="Terms">I agree to the course terms</label>
+                 </div>
+
+                 <button type="submit">Register Now</button>   
+               
+            </form>
+
+        </div>   
+
+    </body>
+</html>
